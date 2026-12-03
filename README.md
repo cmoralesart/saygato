@@ -16,6 +16,7 @@ Static HTML and CSS only. No trackers, no analytics, no CDNs, and no third-party
 | `css/styles.css` | Shared styles |
 | `img/` | Icon, favicons, og.jpg share image, cat art (`cats/`, from the app), scene art (`scenes/`: hero, word game, Cat Closet), small tile and object art (`art/`), page confetti (`confetti.svg`), Apple App Store badges (`badges/`, official artwork, do not edit) |
 | `fonts/` | Self-hosted WOFF2 fonts plus OFL license texts |
+| `video/` | Short Meet Churro clip on the home pages (EN/ES, square, with music), plus a poster frame |
 
 Contact: saygatoapp@gmail.com. Android backup is off (`allowBackup=false` from v8.8); iPhone/iPad pages keep a neutral line about the owner's own device backups.
 

@@ -87,6 +87,13 @@ main.home>section>h2{margin-bottom:1.25rem}
 main.home>section>h2::after{content:"";display:block;width:3.6rem;height:.4rem;border-radius:99px;margin-top:.55rem;
   background:linear-gradient(90deg,var(--purple),#FF8FB1)}
 
+/* Meet Churro */
+.meet-churro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,22rem);gap:1.75rem;align-items:center}
+.meet-churro .meet-copy p{margin:.6rem 0 0;color:var(--text-2);max-width:34rem;font-size:1.15rem}
+.meet-churro .music-credit{font-size:.9rem}
+.meet-video{background:#fff;border-radius:var(--radius-card);border-bottom:5px solid var(--card-edge);box-shadow:var(--shadow-card);overflow:hidden;line-height:0}
+.meet-video video{display:block;width:100%;height:auto;aspect-ratio:1/1;background:var(--t-lilac)}
+
 /* Game cards */
 .cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
 .card{overflow:hidden;display:flex;flex-direction:column}
@@ -169,7 +176,8 @@ main:not(.home) li{margin:.3rem 0}
 main:not(.home) section{margin-top:1.5rem}
 
 @media (max-width:900px){
-  .hero{grid-template-columns:1fr}
+  .hero,.meet-churro{grid-template-columns:1fr}
+  .meet-video{max-width:22rem;width:100%;margin:0 auto}
   .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
   .card.wide{grid-column:1/-1}
   .info{grid-template-columns:1fr}
