@@ -2,7 +2,7 @@
 
 Live at **https://cmoralesart.github.io/saygato/** (GitHub Pages, from `main`, root). Published Nov 19–20, 2026.
 
-Static HTML and CSS only. No trackers, no analytics, no CDNs, and no third-party requests. Fonts (Fraunces and Atkinson Hyperlegible, SIL OFL 1.1) are self-hosted in `fonts/` with their license files. The app's code lives in the separate private `SayGatoApp` repository.
+Static HTML and CSS only. No trackers, no analytics, no CDNs, and no third-party requests. Fonts (Nunito and Atkinson Hyperlegible, SIL OFL 1.1, the same as the app) are self-hosted in `fonts/` with their license files. The app's code lives in the separate private `SayGatoApp` repository.
 
 | Path | Page |
 |---|---|
@@ -14,7 +14,7 @@ Static HTML and CSS only. No trackers, no analytics, no CDNs, and no third-party
 | `es/support.html` | Ayuda (es-MX) |
 | `404.html` | Not-found page |
 | `css/styles.css` | Shared styles |
-| `img/` | Icon, favicons, og.jpg share image, Churro art (`art/`), game-card art (`cards/`), app screenshots (`shots/`), Apple App Store badges (`badges/`, official artwork, do not edit) |
+| `img/` | Icon, favicons, og.jpg share image, cat art (`cats/`, from the app), scene art (`scenes/`: hero, word game, Cat Closet), small tile and object art (`art/`), page confetti (`confetti.svg`), Apple App Store badges (`badges/`, official artwork, do not edit) |
 | `fonts/` | Self-hosted WOFF2 fonts plus OFL license texts |
 
 Contact: saygatoapp@gmail.com. Android backup is off (`allowBackup=false` from v8.8); iPhone/iPad pages keep a neutral line about the owner's own device backups.
