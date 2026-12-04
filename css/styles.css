@@ -154,6 +154,10 @@ footer a{color:#fff;text-decoration-color:rgba(255,255,255,.7)}
 footer a:hover{color:#FFE9A8}
 footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin-bottom:.9rem}
 footer nav a{font-family:var(--head);font-weight:800}
+footer .foot-social{display:flex;flex-wrap:wrap;gap:.35rem 1.15rem;margin:0 0 .7rem;font-size:.95rem}
+footer .foot-social a{display:inline-flex;align-items:center;gap:.4rem;font-family:var(--head);font-weight:800;text-decoration:none}
+footer .foot-social a:hover,footer .foot-social a:focus-visible{text-decoration:underline;text-decoration-color:currentColor}
+footer .foot-social svg{width:1.05em;height:1.05em;flex:none}
 footer p{margin:.3rem 0;max-width:36rem}
 footer .fine{font-size:.9rem;color:#E4D8FF}
 footer .foot-get{display:flex;flex-direction:column;align-items:flex-start;gap:.7rem}
